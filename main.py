@@ -1,11 +1,14 @@
+
 # name and welcome message
 name = input("Enter your name: ")
 print("Welcome " + name, "to your Grade Tracker")
 
 # variables
 grades = []
- # DEBUGGING 001: Prompt user for number of grades to enter <------
+
+# DEBUGGING 001: Prompt user for number of grades to enter
 num__grades = int(input("How many grades would you like to enter? "))
+
 for i in range(num__grades):
     grade = int(input(f"Enter grade {i + 1}: "))
     grades.append(grade)
@@ -69,10 +72,9 @@ while True:
 
     # Display current grades
     elif choice == "2":
-        if grades_entered:
-            print(f"Your first grade is: {grade1}")
-            print(f"Your second grade is: {grade2}")
-            print(f"Your third grade is: {grade3}")
+        if grades:
+            for i, grade in enumerate(grades, start=1):
+                print(f"Grade {i}: {grade}")
         else:
             print("Please enter your grades first.")
 
