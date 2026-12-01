@@ -1,4 +1,4 @@
-
+# Gather name and welcome message
 name = input("Enter your name: ")
 print("Welcome " + name, "to your Grade Tracker")
 
