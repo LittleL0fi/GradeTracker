@@ -1,8 +1,8 @@
-# Gather name and welcome message
+# name and welcome message
 name = input("Enter your name: ")
 print("Welcome " + name, "to your Grade Tracker")
 
-# Initialize variables
+# variables
 grade1 = 0
 grade2 = 0
 grade3 = 0
